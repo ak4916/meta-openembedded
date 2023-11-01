@@ -15,7 +15,6 @@ DEPENDS = "bison-native gettext-native coreutils-native"
 
 SRC_URI = " \
 	git://gitlab.com/apparmor/apparmor.git;protocol=https;branch=apparmor-2.13 \
-	file://disable_perl_h_check.patch \
 	file://crosscompile_perl_bindings.patch \
 	file://apparmor.rc \
 	file://functions \
@@ -25,7 +24,7 @@ SRC_URI = " \
 	file://run-ptest \
 	"
 
-SRCREV = "df0ac742f7a1146181d8734d03334494f2015134"
+SRCREV = "b1d7dcab241f35e54ae6a32649eae51cf04553f3"
 S = "${WORKDIR}/git"
 
 PARALLEL_MAKE = ""
